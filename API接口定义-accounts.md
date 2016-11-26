@@ -91,7 +91,7 @@ POST /api/v1/accounts
 
 ## 修改账户
 ```
-POST /api/v1/accounts/:id
+PUT /api/v1/accounts/:id
 ```
 参数：
 ```
