@@ -5,25 +5,20 @@ POST   /api/v1/login
 参数：
 ```
 {
-    "username": "phone_number/email",
+    "username": "phone_number",
     "password": "xxxx"
 }
 ```
 响应：
 ```
 {
-    "code": 0,
-    "message": "success",
-    "data": {
-        "type": "值待定",
-        "mobile_number": "18112345678",
-        "email": "xxx",
-        "level": "1",
-        "customer": {
-            "nick_name": "",
-            "heard_url": ""
-        }
-    }
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 1,
+    "mobile_number": "18161803333",
+    "authentication_token": "/lGgPKauVRij+ca2fnB0e9R0q5aoycY2RVPoyapbv+wWE2wu0g89lx6WgfEm5jnZYmRPFfskdxTKbHVs4EDFZQ=="
+  }
 }
 ```
 
@@ -41,7 +36,7 @@ id: account id
 ```
 {
     "code": 0,
-    "message": "success"
+    "message": "successful"
 }
 ```
 
