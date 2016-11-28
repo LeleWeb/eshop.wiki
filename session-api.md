@@ -1,13 +1,11 @@
-## 创建账户
+## 登录
 ```
-POST /api/v1/session
+POST   /api/v1/login
 ```
 参数：
 ```
 {
-    "type": "customer",
-    "mobile_number": "18112345678",
-    "email": "xxx",
+    "username": "phone_number/email",
     "password": "xxxx"
 }
 ```
@@ -17,23 +15,23 @@ POST /api/v1/session
     "code": 0,
     "message": "success",
     "data": {
-        "id": 1,
-        "uuid": "uuid",
-        "type": "",
+        "type": "值待定",
         "mobile_number": "18112345678",
         "email": "xxx",
         "level": "1",
-        "created_at": "",
-        "updated_at": ""
+        "customer": {
+            "nick_name": "",
+            "heard_url": ""
+        }
     }
 }
 ```
 
 ***
 
-## 删除账户
+## 登出
 ```
-DELETE /api/v1/session
+POST   /api/v1/logout
 ```
 参数：
 ```
