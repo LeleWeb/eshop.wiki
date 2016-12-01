@@ -63,10 +63,11 @@ POST /api/v1/categories
 参数：
 ```
 {
-    "type": "customer",
-    "mobile_number": "18112345678",
-    "email": "xxx",
-    "password": "xxxx"
+    "category": {
+        "name": "root",
+"type":"root",
+        "parent_id": ""
+    }
 }
 ```
 响应：
