@@ -1,7 +1,7 @@
-# accounts api
-## 查询所有账户
+# products api
+## 查询所有商品
 ```
-GET /api/v1/accounts
+GET /api/v1/products 
 ```
 参数：
 ```
