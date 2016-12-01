@@ -64,8 +64,8 @@ POST /api/v1/categories
 ```
 {
     "category": {
-        "name": "root",
-"type":"root",
+        "name": "环球捕手",
+        "type": "root",
         "parent_id": ""
     }
 }
