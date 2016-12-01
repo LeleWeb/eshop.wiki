@@ -1,7 +1,7 @@
 # products api
 ## 查询所有商品
 ```
-GET /api/v1/products 
+GET /api/v1/accounts/:account_id/stores/:store_id/products
 ```
 参数：
 ```
@@ -28,9 +28,9 @@ GET /api/v1/products
 ```
 
 ***
-## 查询单个账户
+## 查询单个商品
 ```
-GET /api/v1/accounts/:id
+GET /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 参数：
 ```
@@ -56,42 +56,9 @@ id: account id
 
 ***
 
-## 创建账户
+## 创建商品
 ```
-POST /api/v1/accounts
-```
-参数：
-```
-{
-    "type": "customer",
-    "mobile_number": "18112345678",
-    "email": "xxx",
-    "password": "xxxx"
-}
-```
-响应：
-```
-{
-    "code": 0,
-    "message": "success",
-    "data": {
-        "id": 1,
-        "uuid": "uuid",
-        "type": "",
-        "mobile_number": "18112345678",
-        "email": "xxx",
-        "level": "1",
-        "created_at": "",
-        "updated_at": ""
-    }
-}
-```
-
-***
-
-## 修改账户
-```
-PUT /api/v1/accounts/:id
+POST /api/v1/accounts/:account_id/stores/:store_id/products
 ```
 参数：
 ```
@@ -122,9 +89,42 @@ PUT /api/v1/accounts/:id
 
 ***
 
-## 删除账户
+## 修改商品
 ```
-DELETE /api/v1/accounts/:id
+PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
+```
+参数：
+```
+{
+    "type": "customer",
+    "mobile_number": "18112345678",
+    "email": "xxx",
+    "password": "xxxx"
+}
+```
+响应：
+```
+{
+    "code": 0,
+    "message": "success",
+    "data": {
+        "id": 1,
+        "uuid": "uuid",
+        "type": "",
+        "mobile_number": "18112345678",
+        "email": "xxx",
+        "level": "1",
+        "created_at": "",
+        "updated_at": ""
+    }
+}
+```
+
+***
+
+## 删除商品
+```
+DELETE /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 参数：
 ```
