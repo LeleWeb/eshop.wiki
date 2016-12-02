@@ -73,19 +73,22 @@ POST /api/v1/categories
 响应：
 ```
 {
-  "code": 0,
-  "message": "successful",
-  "data": {
-    "parent_id": null,
-    "id": 2,
-    "depth": 0,
-    "name": "root",
-    "lft": 3,
-    "rgt": 4,
-    "children_count": 0,
-    "created_at": "2016-12-02T01:38:32.000Z",
-    "updated_at": "2016-12-02T01:38:32.000Z"
-  }
+    "code": 0,
+    "message": "successful",
+    "data": [
+        {
+            "环球捕手": [
+                {
+                    "进口系": []
+                },
+                "养生系",
+                "特产系",
+                "坚果系",
+                "鲜果系",
+                "零食系"
+            ]
+        }
+    ]
 }
 ```
 
