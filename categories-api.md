@@ -14,15 +14,26 @@ GET /api/v1/categories
     "message": "successful",
     "data": [
         {
-            "环球捕手": [
+            "name": "环球捕手",
+            "children": [
                 {
-                    "进口系": []
+                    "name": "进口系"
                 },
-                "养生系",
-                "特产系",
-                "坚果系",
-                "鲜果系",
-                "零食系"
+                {
+                    "name": "养生系"
+                },
+                {
+                    "name": "特产系"
+                },
+                {
+                    "name": "坚果系"
+                },
+                {
+                    "name": "鲜果系"
+                },
+                {
+                    "name": "零食系"
+                }
             ]
         }
     ]
@@ -42,17 +53,32 @@ id: account id
 ```
 {
     "code": 0,
-    "message": "success",
-    "data": {
-        "id": 1,
-        "uuid": "uuid",
-        "type": "",
-        "mobile_number": "18112345678",
-        "email": "xxx",
-        "level": "1",
-        "created_at": "",
-        "updated_at": ""
-    }
+    "message": "successful",
+    "data": [
+        {
+            "name": "环球捕手",
+            "children": [
+                {
+                    "name": "进口系"
+                },
+                {
+                    "name": "养生系"
+                },
+                {
+                    "name": "特产系"
+                },
+                {
+                    "name": "坚果系"
+                },
+                {
+                    "name": "鲜果系"
+                },
+                {
+                    "name": "零食系"
+                }
+            ]
+        }
+    ]
 }
 ```
 
