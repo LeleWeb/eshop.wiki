@@ -73,18 +73,19 @@ POST /api/v1/categories
 响应：
 ```
 {
-    "code": 0,
-    "message": "success",
-    "data": {
-        "id": 1,
-        "uuid": "uuid",
-        "type": "",
-        "mobile_number": "18112345678",
-        "email": "xxx",
-        "level": "1",
-        "created_at": "",
-        "updated_at": ""
-    }
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "parent_id": null,
+    "id": 2,
+    "depth": 0,
+    "name": "root",
+    "lft": 3,
+    "rgt": 4,
+    "children_count": 0,
+    "created_at": "2016-12-02T01:38:32.000Z",
+    "updated_at": "2016-12-02T01:38:32.000Z"
+  }
 }
 ```
 
