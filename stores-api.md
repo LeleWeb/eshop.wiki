@@ -10,20 +10,22 @@ GET /api/v1/accounts/:account_id/stores
 响应：
 ```
 {
-    "code": 0,
-    "message": "successful",
-    "data": [
-        {
-            "id": 1,
-            "uuid": "123",
-            "mobile_number": "18161803190",
-            "email": "719048757@qq.com",
-            "created_at": "2016-11-29T07:53:32.000Z",
-            "updated_at": "2016-11-29T09:14:26.000Z",
-            "authentication_token": "kWjTYg/DKr3mJp+6/ucQHnMa8qcMVbU55Q2UuM8UYiyrO4QCookE+gsYHAciux6J9fNrogZQowzF2gGmF5ucEw==",
-            "password_digest": "$2a$10$ZVZttsG0cmbc.GpYAzVOEu5gNjDpSORhcbNkLHrgsx9c.MFx5R1nK"
-        }
-    ]
+  "code": 0,
+  "message": "successful",
+  "data": [
+    {
+      "id": 1,
+      "account_id": null,
+      "name": "环球捕手",
+      "description": "微商城",
+      "property": null,
+      "address": "西安高新",
+      "mobile_number": "18112345678",
+      "remark": null,
+      "created_at": "2016-12-01T10:41:42.000Z",
+      "updated_at": "2016-12-03T06:21:26.000Z"
+    }
+  ]
 }
 ```
 
@@ -39,18 +41,20 @@ id: account id
 响应：
 ```
 {
-    "code": 0,
-    "message": "success",
-    "data": {
-        "id": 1,
-        "uuid": "uuid",
-        "type": "",
-        "mobile_number": "18112345678",
-        "email": "xxx",
-        "level": "1",
-        "created_at": "",
-        "updated_at": ""
-    }
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 1,
+    "account_id": null,
+    "name": "环球捕手",
+    "description": "微商城",
+    "property": null,
+    "address": "西安高新",
+    "mobile_number": "18112345678",
+    "remark": null,
+    "created_at": "2016-12-01T10:41:42.000Z",
+    "updated_at": "2016-12-03T06:21:26.000Z"
+  }
 }
 ```
 
@@ -63,27 +67,33 @@ POST /api/v1/accounts/:account_id/stores
 参数：
 ```
 {
-    "type": "customer",
-    "mobile_number": "18112345678",
-    "email": "xxx",
-    "password": "xxxx"
+    "store": {
+        "name": "环球捕手",
+        "description": "网购平台",
+        "property": 1,
+        "address": "西安",
+        "mobile_number": "xxx",
+        "remark": "备注"
+    }
 }
 ```
 响应：
 ```
 {
-    "code": 0,
-    "message": "success",
-    "data": {
-        "id": 1,
-        "uuid": "uuid",
-        "type": "",
-        "mobile_number": "18112345678",
-        "email": "xxx",
-        "level": "1",
-        "created_at": "",
-        "updated_at": ""
-    }
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 2,
+    "account_id": 1,
+    "name": "环球捕手",
+    "description": "网购平台",
+    "property": 1,
+    "address": "西安",
+    "mobile_number": "xxx",
+    "remark": "备注",
+    "created_at": "2016-12-03T06:21:26.000Z",
+    "updated_at": "2016-12-03T06:21:26.000Z"
+  }
 }
 ```
 
@@ -96,27 +106,33 @@ PUT /api/v1/accounts/:account_id/stores/:id
 参数：
 ```
 {
-    "type": "customer",
-    "mobile_number": "18112345678",
-    "email": "xxx",
-    "password": "xxxx"
+    "store": {
+        "name": "环球捕手1",
+        "description": "网购平台",
+        "property": 1,
+        "address": "西安",
+        "mobile_number": "xxx",
+        "remark": "备注"
+    }
 }
 ```
 响应：
 ```
 {
-    "code": 0,
-    "message": "success",
-    "data": {
-        "id": 1,
-        "uuid": "uuid",
-        "type": "",
-        "mobile_number": "18112345678",
-        "email": "xxx",
-        "level": "1",
-        "created_at": "",
-        "updated_at": ""
-    }
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 2,
+    "name": "环球捕手1",
+    "description": "网购平台",
+    "property": 1,
+    "address": "西安",
+    "mobile_number": "xxx",
+    "remark": "备注",
+    "account_id": 1,
+    "created_at": "2016-12-03T06:21:26.000Z",
+    "updated_at": "2016-12-03T06:36:55.000Z"
+  }
 }
 ```
 
@@ -133,8 +149,20 @@ id: account id
 响应：
 ```
 {
-    "code": 0,
-    "message": "success"
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 2,
+    "name": "环球捕手1",
+    "description": "网购平台",
+    "property": 1,
+    "address": "西安",
+    "mobile_number": "xxx",
+    "remark": "备注",
+    "account_id": 1,
+    "created_at": "2016-12-03T06:21:26.000Z",
+    "updated_at": "2016-12-03T06:36:55.000Z"
+  }
 }
 ```
 
