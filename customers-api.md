@@ -10,33 +10,28 @@ GET /api/v1/accounts/:account_id/customers
 响应：
 ```
 {
-    "code": 0,
-    "message": "successful",
-    "data": [
-        {
-            "name": "环球捕手",
-            "children": [
-                {
-                    "name": "进口系"
-                },
-                {
-                    "name": "养生系"
-                },
-                {
-                    "name": "特产系"
-                },
-                {
-                    "name": "坚果系"
-                },
-                {
-                    "name": "鲜果系"
-                },
-                {
-                    "name": "零食系"
-                }
-            ]
-        }
-    ]
+  "code": 0,
+  "message": "successful",
+  "data": [
+    {
+      "id": 2,
+      "account_id": null,
+      "wechat_id": "1",
+      "mobile_number": "18161803190",
+      "nick_name": "bluesky",
+      "heard_url": null,
+      "real_name": "大卫",
+      "gender": "男",
+      "age": 20,
+      "address": "西安",
+      "is_wechat_focus": true,
+      "level": 0,
+      "integral": 0,
+      "remark": "备注",
+      "created_at": "2016-12-03T03:48:26.000Z",
+      "updated_at": "2016-12-03T03:48:26.000Z"
+    }
+  ]
 }
 ```
 
@@ -52,33 +47,26 @@ id: account id
 响应：
 ```
 {
-    "code": 0,
-    "message": "successful",
-    "data": [
-        {
-            "name": "环球捕手",
-            "children": [
-                {
-                    "name": "进口系"
-                },
-                {
-                    "name": "养生系"
-                },
-                {
-                    "name": "特产系"
-                },
-                {
-                    "name": "坚果系"
-                },
-                {
-                    "name": "鲜果系"
-                },
-                {
-                    "name": "零食系"
-                }
-            ]
-        }
-    ]
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 3,
+    "account_id": null,
+    "wechat_id": "1",
+    "mobile_number": "18161803190",
+    "nick_name": "bluesky",
+    "heard_url": null,
+    "real_name": "大卫",
+    "gender": "男",
+    "age": 20,
+    "address": "西安",
+    "is_wechat_focus": true,
+    "level": 0,
+    "integral": 0,
+    "remark": "备注",
+    "created_at": "2016-12-03T04:09:38.000Z",
+    "updated_at": "2016-12-03T04:09:38.000Z"
+  }
 }
 ```
 
