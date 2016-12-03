@@ -1,7 +1,7 @@
-# accounts api
+# customers api
 ## 查询所有分类
 ```
-GET /api/v1/categories
+GET /api/v1/accounts/:account_id/customers
 ```
 参数：
 ```
@@ -43,7 +43,7 @@ GET /api/v1/categories
 ***
 ## 查询单个分类
 ```
-GET /api/v1/categories/:id
+GET /api/v1/accounts/:account_id/customers/:id
 ```
 参数：
 ```
@@ -86,7 +86,7 @@ id: account id
 
 ## 创建分类
 ```
-POST /api/v1/categories
+POST /api/v1/accounts/:account_id/customers
 ```
 参数：
 ```
@@ -121,7 +121,7 @@ POST /api/v1/categories
 
 ## 修改分类
 ```
-PUT /api/v1/categories/:id
+PUT /api/v1/accounts/:account_id/customers/:id
 ```
 参数：
 ```
@@ -154,7 +154,7 @@ PUT /api/v1/categories/:id
 
 ## 删除分类
 ```
-DELETE /api/v1/categories/:id
+DELETE /api/v1/accounts/:account_id/customers/:id
 ```
 参数：
 ```
