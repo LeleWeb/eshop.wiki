@@ -38,20 +38,18 @@ POST   /api/v1/login
             "created_at": "2016-12-03T04:09:38.000Z",
             "updated_at": "2016-12-03T04:09:38.000Z"
         },
-        "stores": [
-            {
-                "id": 1,
-                "account_id": null,
-                "name": "环球捕手",
-                "description": "微商城",
-                "property": null,
-                "address": "西安高新",
-                "mobile_number": "18112345678",
-                "remark": null,
-                "created_at": "2016-12-01T10:41:42.000Z",
-                "updated_at": "2016-12-03T06:21:26.000Z"
-            }
-        ]
+        "store": {
+            "id": 1,
+            "account_id": null,
+            "name": "环球捕手",
+            "description": "微商城",
+            "property": null,
+            "address": "西安高新",
+            "mobile_number": "18112345678",
+            "remark": null,
+            "created_at": "2016-12-01T10:41:42.000Z",
+            "updated_at": "2016-12-03T06:21:26.000Z"
+        }
     }
 }
 ```
