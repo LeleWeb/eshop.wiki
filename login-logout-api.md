@@ -73,3 +73,10 @@ id: account id
 ```
 
 ***
+
+# 微信网页授权登录流程
+## 整理流程描述
+* 引导用户点击网页登录授权页面（https://open.weixin.qq.com/connect/oauth2/authorize?appid=APPID&redirect_uri=REDIRECT_URI&response_type=code&scope=SCOPE&state=STATE#wechat_redirect） 
+* 用户授权成功，获取微信用户信息（openid等），生成本系统c,customer信息。    
+* 后端重定向到商场首页并携带account_id参数。  
+* 前端如果解析到有account_id参数，则说明是网页授权登录，需要在调用查询account详情接口再获取用户的本系统信息。  
