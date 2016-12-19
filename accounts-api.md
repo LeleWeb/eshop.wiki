@@ -39,18 +39,55 @@ id: account id
 响应：
 ```
 {
-    "code": 0,
-    "message": "success",
-    "data": {
-        "id": 1,
-        "uuid": "uuid",
-        "type": "",
-        "mobile_number": "18112345678",
-        "email": "xxx",
-        "level": "1",
-        "created_at": "",
-        "updated_at": ""
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "account": {
+      "id": 1,
+      "mobile_number": "18161803190",
+      "authentication_token": "/j73wQ4tan0JJmrCzl7yOWRzUANqL2iWea2WQ+nl4oF+1rqETV//RYVTX0yAUedyrFuroSgLfrGEu1hOiAs64g=="
+    },
+    "customer": {
+      "id": 5,
+      "account_id": 1,
+      "mobile_number": "18161803190",
+      "real_name": "大卫",
+      "gender": "男",
+      "age": 20,
+      "address": "西安",
+      "level": 0,
+      "integral": 0,
+      "remark": "备注",
+      "created_at": "2016-12-03T06:59:20.000Z",
+      "updated_at": "2016-12-03T06:59:20.000Z",
+      "access_token": null,
+      "expires_in": null,
+      "refresh_token": null,
+      "openid": null,
+      "scope": null,
+      "unionid": null,
+      "nickname": null,
+      "sex": null,
+      "province": null,
+      "city": null,
+      "country": null,
+      "headimgurl": null,
+      "privilege": null,
+      "language": null
+    },
+    "store": {
+      "id": 3,
+      "account_id": 1,
+      "name": "环球捕手",
+      "description": "网购平台",
+      "property": 1,
+      "address": "西安",
+      "mobile_number": "xxx",
+      "remark": "备注",
+      "created_at": "2016-12-03T06:51:18.000Z",
+      "updated_at": "2016-12-03T06:51:18.000Z"
     }
+  }
 }
 ```
 
