@@ -368,7 +368,7 @@ GET /api/v1/accounts/:account_id/stores/:store_id/products?category=all&limit=10
 }
 ```
 
-## 查询所有商家
+## 查询商家所有商品
 ```
 GET /api/v1/accounts/:account_id/stores/:store_id/products
 ```
@@ -406,13 +406,13 @@ GET /api/v1/accounts/:account_id/stores/:store_id/products
 ```
 
 ***
-## 查询单个账户
+## 查询商品详情
 ```
-GET /api/v1/accounts/:account_id/stores/:store_id/products/:id
+GET /api/v1/accounts/:account_id/stores/:store_id/products/:id?customer_id=1
 ```
 参数：
 ```
-id: account id
+customer_id: 如果存在该参数，表示需要返回该参数指定的customer对于该商品是否已经添加收藏；  
 ```
 响应：
 ```
