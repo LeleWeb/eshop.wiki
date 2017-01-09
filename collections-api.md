@@ -135,25 +135,12 @@ DELETE /api/v1/collections/:id
 ```
 参数：
 ```
-id: account id
 ```
 响应：
 ```
 {
   "code": 0,
-  "message": "successful",
-  "data": {
-    "id": 1,
-    "object_type": "Product",
-    "object_id": 16,
-    "owner_type": "Customer",
-    "owner_id": 4,
-    "is_deleted": null,
-    "remark": null,
-    "deleted_at": null,
-    "created_at": "2016-12-06T07:06:36.000Z",
-    "updated_at": "2016-12-06T07:06:36.000Z"
-  }
+  "message": "successful"
 }
 ```
 
