@@ -417,42 +417,129 @@ customer_id: 如果存在该参数，表示需要返回该参数指定的custome
 响应：
 ```
 {
-    "code": 0,
-    "message": "successful",
-    "data": {
-        "id": 17,
-        "uuid": null,
-        "store_id": null,
-        "name": "美国嘎啦果",
-        "description": "果皮光泽鲜艳  浓甜芳香",
-        "detail": "进口嘎啦果4斤装",
-        "stock": 841,
-        "price": 89,
-        "real_price": 89,
-        "status": 0,
-        "property": 0,
-        "is_deleted": null,
-        "remark": "苹果",
-        "deleted_at": null,
-        "created_at": "2016-12-04T07:55:56.000Z",
-        "updated_at": "2016-12-04T07:55:56.000Z",
-        "category_id": 8,
-        "cagetory": "鲜果系",
-        "pictures": [
-            {
-                "id": 1,
-                "name": "img1.png",
-                "url": "/images/huanqiubushou/products/apple/img1.png",
-                "imageable_id": 17,
-                "imageable_type": "Product",
-                "remark": null,
-                "is_deleted": null,
-                "deleted_at": null,
-                "created_at": "2016-12-04T08:07:40.000Z",
-                "updated_at": "2016-12-04T08:07:40.000Z"
-            }
-        ]
-    }
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 2023,
+    "uuid": "3fb1265fb81b1cb6eb3b1f516421ee04",
+    "store_id": null,
+    "name": "阿克苏苹果",
+    "description": "新疆阿克苏冰糖心苹果 新鲜水果红富士丑苹果精选大果10斤包邮阿克苏冰糖心 产自阿克苏 甜脆可口 能带皮吃",
+    "detail": "500g/件 包邮",
+    "stock": 6714,
+    "price": 100,
+    "real_price": 100,
+    "status": 1,
+    "property": null,
+    "is_deleted": false,
+    "remark": null,
+    "deleted_at": null,
+    "created_at": "2016-12-24T03:09:41.000+08:00",
+    "updated_at": "2017-01-06T09:40:18.000+08:00",
+    "category_id": 3,
+    "categories": [
+      {
+        "id": 3,
+        "name": "鲜果",
+        "parent_id": 1,
+        "lft": 15,
+        "rgt": 16,
+        "depth": 0,
+        "children_count": 0,
+        "created_at": "2016-12-23T14:53:07.000+08:00",
+        "updated_at": "2017-01-02T22:21:34.000+08:00"
+      }
+    ],
+    "pictures": {
+      "轮播": [
+        {
+          "id": 17214,
+          "name": null,
+          "url": "/images/huanqiubushou/products/xianguo/apple7/apple7_3.jpg",
+          "imageable_id": 2023,
+          "imageable_type": "Product",
+          "remark": null,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-01-06T02:00:35.000+08:00",
+          "updated_at": "2017-01-06T02:00:35.000+08:00",
+          "category": 1
+        },
+        {
+          "id": 17215,
+          "name": null,
+          "url": "/images/huanqiubushou/products/xianguo/apple7/apple7_1.jpg",
+          "imageable_id": 2023,
+          "imageable_type": "Product",
+          "remark": null,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-01-06T02:00:35.000+08:00",
+          "updated_at": "2017-01-06T02:00:35.000+08:00",
+          "category": 1
+        },
+        {
+          "id": 17216,
+          "name": null,
+          "url": "/images/huanqiubushou/products/xianguo/apple7/apple7_2.jpg",
+          "imageable_id": 2023,
+          "imageable_type": "Product",
+          "remark": null,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-01-06T02:00:35.000+08:00",
+          "updated_at": "2017-01-06T02:00:35.000+08:00",
+          "category": 1
+        }
+      ],
+      "方正": [
+        {
+          "id": 17211,
+          "name": null,
+          "url": "/images/huanqiubushou/products/xianguo/apple7/apple7_4.jpg",
+          "imageable_id": 2023,
+          "imageable_type": "Product",
+          "remark": null,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-01-06T02:00:35.000+08:00",
+          "updated_at": "2017-01-06T02:00:35.000+08:00",
+          "category": 2
+        }
+      ],
+      "详情": [
+        {
+          "id": 17213,
+          "name": null,
+          "url": "/images/huanqiubushou/products/xianguo/apple7/apple7_9.jpg",
+          "imageable_id": 2023,
+          "imageable_type": "Product",
+          "remark": null,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-01-06T02:00:35.000+08:00",
+          "updated_at": "2017-01-06T02:00:35.000+08:00",
+          "category": 3
+        }
+      ],
+      "全尺寸": [
+        {
+          "id": 17212,
+          "name": null,
+          "url": "/images/huanqiubushou/products/xianguo/apple7/apple7_5.jpg",
+          "imageable_id": 2023,
+          "imageable_type": "Product",
+          "remark": null,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-01-06T02:00:35.000+08:00",
+          "updated_at": "2017-01-06T02:00:35.000+08:00",
+          "category": 4
+        }
+      ]
+    },
+    "is_collected": true
+  }
 }
 ```
 
