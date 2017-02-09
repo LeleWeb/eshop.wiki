@@ -8,27 +8,15 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
 ```
 {
     "product": {
-        "uuid": null,
-        "name": "小米5555",
-        "description": "屌丝神器",
-        "detail": "商品详情",
+        "name": "洛川红富士",
+        "description": "脆甜可口，不打蜡",
         "stock": 100,
         "price": 1999,
         "real_price": 999.12,
         "status": 0,
-        "property": null,
-        "remark": null,
-        "details": [
-            {
-                "detail_item_id": 1,
-                "content": "小米"
-            },
-            {
-                "detail_item_id": 2,
-                "content": "5寸"
-            }
-        ],
-        "category_id": 1
+        "remark": "",
+        "category_id": 1,
+        "unit": "斤/份/个"
     }
 }
 ```
