@@ -25,9 +25,9 @@ POST /api/v1/images
 参数：
 ```
 {
-    "picture": {
+    "image": {
         "name": "xxx",
-        "url": "xxx",
+        "remark": "xxx",
         "category": 1,
     },
     "owner_id": 1,
