@@ -37,55 +37,60 @@ POST /api/v1/images
 响应：
 ```
 {
-  "code": 0,
-  "message": "successful",
-  "data": {
-    "id": 1,
-    "name": "img1.png",
-    "url": "/images/huanqiubushou/products/apple/img1.png",
-    "imageable_id": 17,
-    "imageable_type": "Product",
-    "remark": null,
-    "is_deleted": null,
-    "deleted_at": null,
-    "created_at": "2016-12-04T08:07:40.000Z",
-    "updated_at": "2016-12-04T08:07:40.000Z"
-  }
-}
-```
-
-## 创建多张图片
-```
-POST /api/v1/upload_multiple_files
-```
-参数：
-```
-{
-    "image": {
-        "name": "xxx",
-        "remark": "xxx",
+    "code": 0,
+    "message": "successful",
+    "data": {
+        "id": 42,
+        "name": "test.png",
+        "imageable_id": 2022,
+        "imageable_type": "Product",
+        "remark": "remark",
+        "is_deleted": null,
+        "deleted_at": null,
+        "created_at": "2017-02-11T21:12:51.000+08:00",
+        "updated_at": "2017-02-11T21:12:51.000+08:00",
+        "picture": {
+            "url": null
+        },
         "category": 1,
-    },
-    "owner_id": 1,
-    "owner_type": "Product"
-}
-```
-响应：
-```
-{
-  "code": 0,
-  "message": "successful",
-  "data": {
-    "id": 1,
-    "name": "img1.png",
-    "url": "/images/huanqiubushou/products/apple/img1.png",
-    "imageable_id": 17,
-    "imageable_type": "Product",
-    "remark": null,
-    "is_deleted": null,
-    "deleted_at": null,
-    "created_at": "2016-12-04T08:07:40.000Z",
-    "updated_at": "2016-12-04T08:07:40.000Z"
-  }
+        "pictures": [
+            {
+                "id": 59,
+                "image_id": 42,
+                "document": {
+                    "url": "/uploads/document/document/59/1378060-2a5b804101c90da2.jpg"
+                },
+                "created_at": "2017-02-11T21:12:51.000+08:00",
+                "updated_at": "2017-02-11T21:12:51.000+08:00"
+            },
+            {
+                "id": 60,
+                "image_id": 42,
+                "document": {
+                    "url": "/uploads/document/document/60/1378060-275ef4fbd48dbef0.jpg"
+                },
+                "created_at": "2017-02-11T21:12:51.000+08:00",
+                "updated_at": "2017-02-11T21:12:51.000+08:00"
+            },
+            {
+                "id": 61,
+                "image_id": 42,
+                "document": {
+                    "url": "/uploads/document/document/61/1378060-364fb5899d9d784b.jpg"
+                },
+                "created_at": "2017-02-11T21:12:51.000+08:00",
+                "updated_at": "2017-02-11T21:12:51.000+08:00"
+            },
+            {
+                "id": 62,
+                "image_id": 42,
+                "document": {
+                    "url": "/uploads/document/document/62/1378060-a5b41b0855ec0ce5.jpg"
+                },
+                "created_at": "2017-02-11T21:12:51.000+08:00",
+                "updated_at": "2017-02-11T21:12:51.000+08:00"
+            }
+        ]
+    }
 }
 ```
