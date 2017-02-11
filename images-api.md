@@ -25,13 +25,13 @@ POST /api/v1/images
 参数：
 ```
 {
-    "image": {
-        "name": "xxx",
-        "remark": "xxx",
-        "category": 1,
-    },
+    "category": 1,
     "owner_id": 1,
-    "owner_type": "Product"
+    "owner_type": "Product",
+    "document_data": [
+        "file data stream1",
+        "file data stream2"
+    ]
 }
 ```
 响应：
