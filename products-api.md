@@ -553,26 +553,16 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
 ```
 {
     "product": {
-        "uuid": null,
-        "name": "小米5555",
-        "description": "屌丝神器",
+        "name": "苹果",
+        "description": "脆甜，不打蜡",
         "detail": "商品详情",
         "stock": 100,
+        "unit": "斤",
         "price": 1999,
         "real_price": 999.12,
         "status": 0,
-        "property": null,
-        "remark": null,
-        "details": [
-            {
-                "detail_item_id": 1,
-                "content": "小米"
-            },
-            {
-                "detail_item_id": 2,
-                "content": "5寸"
-            }
-        ],
+        "property": 0,
+        "remark": "",
         "category_id": 1
     }
 }
@@ -612,18 +602,21 @@ PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 参数：
 ```
- {
-      "uuid": null,
-      "name": "小米666",
-      "description": "屌丝神器",
-      "detail": "商品详情",
-      "stock": 100,
-      "price": 1999,
-      "real_price": 999.12,
-      "status": 0,
-      "property": null,
-      "remark": null
- }
+{
+    "product": {
+        "name": "苹果",
+        "description": "脆甜，不打蜡",
+        "detail": "商品详情",
+        "stock": 100,
+        "unit": "斤",
+        "price": 1999,
+        "real_price": 999.12,
+        "status": 0,
+        "property": 0,
+        "remark": "",
+        "category_id": 1
+    }
+}
 ```
 响应：
 ```
