@@ -2,6 +2,8 @@
 ## 指定买家的所有订单
 ```
 GET /api/v1/orders?buyer_type=x&buyer_id=x
+GET /api/v1/orders?status=1
+GET /api/v1/orders?begin_time=xxx&end_time=xxx
 ```
 参数：
 ```
