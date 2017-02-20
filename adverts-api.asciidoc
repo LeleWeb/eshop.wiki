@@ -1,1 +1,336 @@
-Welcome to the eshop wiki!
+
+## 创建广告
+```
+POST /api/v1/adverts
+```
+参数：
+```
+{
+    "advert": {
+        "title": "三八节首页轮播广告",
+        "description": "广告描述",
+        "status": 1,
+        "category": 1,
+        "remark": "xxx",
+        "product_ids": [
+            1,
+            2
+        ]
+    }
+}
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 2,
+    "name": "客户",
+    "code": "1111",
+    "category": 1,
+    "grade": 1,
+    "customer_type": 1,
+    "address": "xxx",
+    "contacter": 1,
+    "remark": "xxx",
+    "created_user": null,
+    "update_user": null,
+    "deleted_at": null,
+    "deleted_user": null,
+    "created_at": "2017-02-17T09:47:44.000Z",
+    "updated_at": "2017-02-17T09:47:44.000Z",
+    "contact": {
+      "id": 15,
+      "contact_type": "Customer",
+      "contact_id": 2,
+      "name": "name test",
+      "tel": "tel test",
+      "email": "email test",
+      "is_default": true,
+      "remark": "remarl test",
+      "created_user": null,
+      "update_user": null,
+      "deleted_at": null,
+      "deleted_user": null,
+      "created_at": "2017-02-17T09:47:44.000Z",
+      "updated_at": "2017-02-17T09:47:44.000Z"
+    },
+    "bank_account": {
+      "id": 15,
+      "account_type": "Customer",
+      "account_id": 2,
+      "bank_name": "back_name",
+      "bank_account": "11111",
+      "is_default": true,
+      "remark": "remark test",
+      "created_user": null,
+      "update_user": null,
+      "deleted_at": null,
+      "deleted_user": null,
+      "created_at": "2017-02-17T09:47:44.000Z",
+      "updated_at": "2017-02-17T09:47:44.000Z"
+    }
+  }
+}
+```
+
+***
+
+## 修改广告信息
+```
+PUT /api/v1/adverts/:id
+```
+参数：
+备注： product_ids为可选参数。  
+```
+{
+    "advert": {
+        "title": "三八节首页轮播广告",
+        "description": "广告描述",
+        "status": 1,
+        "category": 1,
+        "remark": "xxx",
+        "product_ids": [
+            1,
+            2
+        ]
+    }
+}
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 2,
+    "name": "客户1",
+    "code": "1111",
+    "category": 1,
+    "grade": 1,
+    "customer_type": 1,
+    "address": "xxx",
+    "contacter": 1,
+    "remark": "xxx",
+    "created_user": null,
+    "update_user": null,
+    "deleted_at": null,
+    "deleted_user": null,
+    "created_at": "2017-02-17T09:47:44.000Z",
+    "updated_at": "2017-02-17T09:55:28.000Z",
+    "contact": [
+      {
+        "id": 15,
+        "contact_type": "Customer",
+        "contact_id": 2,
+        "name": "name test1",
+        "tel": "tel test",
+        "email": "email test",
+        "is_default": true,
+        "remark": "remarl test",
+        "created_user": null,
+        "update_user": null,
+        "deleted_at": null,
+        "deleted_user": null,
+        "created_at": "2017-02-17T09:47:44.000Z",
+        "updated_at": "2017-02-17T09:55:28.000Z"
+      }
+    ],
+    "bank_account": [
+      {
+        "id": 15,
+        "account_type": "Customer",
+        "account_id": 2,
+        "bank_name": "back_name1",
+        "bank_account": "11111",
+        "is_default": true,
+        "remark": "remark test",
+        "created_user": null,
+        "update_user": null,
+        "deleted_at": null,
+        "deleted_user": null,
+        "created_at": "2017-02-17T09:47:44.000Z",
+        "updated_at": "2017-02-17T09:55:28.000Z"
+      }
+    ]
+  }
+}
+```
+
+***
+
+## 删除客户（软删除）
+```
+DELETE /api/v1/customers/:id
+```
+参数：
+```
+{
+    "suppliers": [
+        2
+    ]
+}
+
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful"
+}
+```
+
+***
+
+## 查询客户详情
+```
+GET /api/v1/customers/:id
+```
+参数：
+```
+无
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 2,
+    "name": "客户1",
+    "code": "1111",
+    "category": 1,
+    "grade": 1,
+    "customer_type": 1,
+    "address": "xxx",
+    "contacter": 1,
+    "remark": "xxx",
+    "created_user": null,
+    "update_user": null,
+    "deleted_at": null,
+    "deleted_user": null,
+    "created_at": "2017-02-17T09:47:44.000Z",
+    "updated_at": "2017-02-17T09:55:28.000Z",
+    "contact": [
+      {
+        "id": 15,
+        "contact_type": "Customer",
+        "contact_id": 2,
+        "name": "name test1",
+        "tel": "tel test",
+        "email": "email test",
+        "is_default": true,
+        "remark": "remarl test",
+        "created_user": null,
+        "update_user": null,
+        "deleted_at": null,
+        "deleted_user": null,
+        "created_at": "2017-02-17T09:47:44.000Z",
+        "updated_at": "2017-02-17T09:55:28.000Z"
+      }
+    ],
+    "bank_account": [
+      {
+        "id": 15,
+        "account_type": "Customer",
+        "account_id": 2,
+        "bank_name": "back_name1",
+        "bank_account": "11111",
+        "is_default": true,
+        "remark": "remark test",
+        "created_user": null,
+        "update_user": null,
+        "deleted_at": null,
+        "deleted_user": null,
+        "created_at": "2017-02-17T09:47:44.000Z",
+        "updated_at": "2017-02-17T09:55:28.000Z"
+      }
+    ]
+  }
+}
+```
+
+***
+
+## 查询客户列表
+```
+GET /api/v1/customers
+```
+参数：
+```
+按照客户检索：GET /api/v1/customers?customer=xxx  
+按照客户联系人：GET /api/v1/customers?contacter=xxx
+按照客户分类：GET /api/v1/customers?category=2
+按照客户级别：GET /api/v1/customers?grade=2
+按照客户类型：GET /api/v1/customers?customer_type=1
+按照系统对接人：GET /api/v1/customers?user=xxx
+分页请求参数： GET /api/v1/customers?page=1&per_page=50   
+
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "total_count": 1,
+    "customers": [
+      {
+        "id": 2,
+        "name": "客户1",
+        "code": "1111",
+        "category": 1,
+        "grade": 1,
+        "customer_type": 1,
+        "address": "xxx",
+        "contacter": 1,
+        "remark": "xxx",
+        "created_user": null,
+        "update_user": null,
+        "deleted_at": null,
+        "deleted_user": null,
+        "created_at": "2017-02-17T09:47:44.000Z",
+        "updated_at": "2017-02-17T09:55:28.000Z",
+        "contact": [
+          {
+            "id": 15,
+            "contact_type": "Customer",
+            "contact_id": 2,
+            "name": "name test1",
+            "tel": "tel test",
+            "email": "email test",
+            "is_default": true,
+            "remark": "remarl test",
+            "created_user": null,
+            "update_user": null,
+            "deleted_at": null,
+            "deleted_user": null,
+            "created_at": "2017-02-17T09:47:44.000Z",
+            "updated_at": "2017-02-17T09:55:28.000Z"
+          }
+        ],
+        "bank_account": [
+          {
+            "id": 15,
+            "account_type": "Customer",
+            "account_id": 2,
+            "bank_name": "back_name1",
+            "bank_account": "11111",
+            "is_default": true,
+            "remark": "remark test",
+            "created_user": null,
+            "update_user": null,
+            "deleted_at": null,
+            "deleted_user": null,
+            "created_at": "2017-02-17T09:47:44.000Z",
+            "updated_at": "2017-02-17T09:55:28.000Z"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+***
