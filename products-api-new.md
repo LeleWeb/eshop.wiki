@@ -1,3 +1,378 @@
+# prices api
+
+## 批量查询商品信息
+```
+GET /api/v1/accounts/:account_id/stores/:store_id/products
+```
+参数：
+```
+按照客户检索：GET /api/v1/customers?customer=xxx  
+按照客户联系人：GET /api/v1/customers?contacter=xxx
+按照客户分类：GET /api/v1/customers?category=2
+按照客户级别：GET /api/v1/customers?grade=2
+按照客户类型：GET /api/v1/customers?customer_type=1
+按照系统对接人：GET /api/v1/customers?user=xxx
+分页请求参数： GET /api/v1/customers?page=1&per_page=50  
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful",
+  "data": [
+    {
+      "category": {
+        "id": 8,
+        "name": "鲜果系",
+        "parent_id": 1,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1,
+        "children_count": 0,
+        "created_at": "2016-12-02T01:45:38.000Z",
+        "updated_at": "2016-12-02T02:54:44.000Z",
+        "picture": {
+          "id": 82,
+          "name": "fruit01.jpg",
+          "url": "/images/huanqiubushou/categories/fruit01.jpg",
+          "imageable_id": 8,
+          "imageable_type": "Category",
+          "remark": null,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2016-12-04T11:23:33.000Z",
+          "updated_at": "2016-12-04T11:23:33.000Z"
+        }
+      },
+      "products": [
+        {
+          "id": 19,
+          "uuid": null,
+          "store_id": null,
+          "name": "美国嘎啦果",
+          "description": "果皮光泽鲜艳  浓甜芳香",
+          "detail": "进口嘎啦果4斤装",
+          "stock": 841,
+          "price": 89,
+          "real_price": 89,
+          "status": 0,
+          "property": 0,
+          "is_deleted": null,
+          "remark": "苹果",
+          "deleted_at": null,
+          "created_at": "2016-12-04T09:13:28.000Z",
+          "updated_at": "2016-12-04T09:13:28.000Z",
+          "category_id": 8,
+          "cagetory": "鲜果系",
+          "pictures": []
+        },
+        {
+          "id": 20,
+          "uuid": null,
+          "store_id": null,
+          "name": "海南超级菠萝蜜",
+          "description": "海南三亚热带新鲜水果 香脆有弹性 果肉香脆爽滑",
+          "detail": "海南三亚热带新鲜水果菠萝蜜20斤 果园现摘 礼盒装",
+          "stock": 0,
+          "price": 288,
+          "real_price": 79.9,
+          "status": 0,
+          "property": 0,
+          "is_deleted": null,
+          "remark": "菠萝蜜",
+          "deleted_at": null,
+          "created_at": "2016-12-04T09:21:14.000Z",
+          "updated_at": "2016-12-04T09:21:14.000Z",
+          "category_id": 8,
+          "cagetory": "鲜果系",
+          "pictures": [
+            {
+              "id": 20,
+              "name": "boluo_01.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_01.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:23:33.000Z",
+              "updated_at": "2016-12-04T09:23:33.000Z"
+            },
+            {
+              "id": 21,
+              "name": "boluo_03.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_03.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:11.000Z",
+              "updated_at": "2016-12-04T09:24:11.000Z"
+            },
+            {
+              "id": 22,
+              "name": "boluo_05.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_05.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:22.000Z",
+              "updated_at": "2016-12-04T09:24:22.000Z"
+            },
+            {
+              "id": 23,
+              "name": "boluo_07.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_07.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:33.000Z",
+              "updated_at": "2016-12-04T09:24:33.000Z"
+            },
+            {
+              "id": 24,
+              "name": "boluo_08.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_08.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:48.000Z",
+              "updated_at": "2016-12-04T09:24:48.000Z"
+            },
+            {
+              "id": 25,
+              "name": "boluo_09.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_09.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:59.000Z",
+              "updated_at": "2016-12-04T09:24:59.000Z"
+            },
+            {
+              "id": 27,
+              "name": "boluo_10.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_10.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:25:26.000Z",
+              "updated_at": "2016-12-04T09:25:26.000Z"
+            },
+            {
+              "id": 31,
+              "name": "small.jpg",
+              "url": "/images/huanqiubushou/products/apple/small.jpg",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:26:41.000Z",
+              "updated_at": "2016-12-04T09:26:41.000Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+## 按照分类查询商品信息
+```
+GET /api/v1/accounts/:account_id/stores/:store_id/products?category=all&limit=10
+```
+参数：
+```
+无
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful",
+  "data": [
+    {
+      "category": {
+        "id": 8,
+        "name": "鲜果系",
+        "parent_id": 1,
+        "lft": 12,
+        "rgt": 13,
+        "depth": 1,
+        "children_count": 0,
+        "created_at": "2016-12-02T01:45:38.000Z",
+        "updated_at": "2016-12-02T02:54:44.000Z",
+        "picture": {
+          "id": 82,
+          "name": "fruit01.jpg",
+          "url": "/images/huanqiubushou/categories/fruit01.jpg",
+          "imageable_id": 8,
+          "imageable_type": "Category",
+          "remark": null,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2016-12-04T11:23:33.000Z",
+          "updated_at": "2016-12-04T11:23:33.000Z"
+        }
+      },
+      "products": [
+        {
+          "id": 19,
+          "uuid": null,
+          "store_id": null,
+          "name": "美国嘎啦果",
+          "description": "果皮光泽鲜艳  浓甜芳香",
+          "detail": "进口嘎啦果4斤装",
+          "stock": 841,
+          "price": 89,
+          "real_price": 89,
+          "status": 0,
+          "property": 0,
+          "is_deleted": null,
+          "remark": "苹果",
+          "deleted_at": null,
+          "created_at": "2016-12-04T09:13:28.000Z",
+          "updated_at": "2016-12-04T09:13:28.000Z",
+          "category_id": 8,
+          "cagetory": "鲜果系",
+          "pictures": []
+        },
+        {
+          "id": 20,
+          "uuid": null,
+          "store_id": null,
+          "name": "海南超级菠萝蜜",
+          "description": "海南三亚热带新鲜水果 香脆有弹性 果肉香脆爽滑",
+          "detail": "海南三亚热带新鲜水果菠萝蜜20斤 果园现摘 礼盒装",
+          "stock": 0,
+          "price": 288,
+          "real_price": 79.9,
+          "status": 0,
+          "property": 0,
+          "is_deleted": null,
+          "remark": "菠萝蜜",
+          "deleted_at": null,
+          "created_at": "2016-12-04T09:21:14.000Z",
+          "updated_at": "2016-12-04T09:21:14.000Z",
+          "category_id": 8,
+          "cagetory": "鲜果系",
+          "pictures": [
+            {
+              "id": 20,
+              "name": "boluo_01.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_01.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:23:33.000Z",
+              "updated_at": "2016-12-04T09:23:33.000Z"
+            },
+            {
+              "id": 21,
+              "name": "boluo_03.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_03.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:11.000Z",
+              "updated_at": "2016-12-04T09:24:11.000Z"
+            },
+            {
+              "id": 22,
+              "name": "boluo_05.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_05.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:22.000Z",
+              "updated_at": "2016-12-04T09:24:22.000Z"
+            },
+            {
+              "id": 23,
+              "name": "boluo_07.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_07.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:33.000Z",
+              "updated_at": "2016-12-04T09:24:33.000Z"
+            },
+            {
+              "id": 24,
+              "name": "boluo_08.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_08.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:48.000Z",
+              "updated_at": "2016-12-04T09:24:48.000Z"
+            },
+            {
+              "id": 25,
+              "name": "boluo_09.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_09.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:24:59.000Z",
+              "updated_at": "2016-12-04T09:24:59.000Z"
+            },
+            {
+              "id": 27,
+              "name": "boluo_10.png",
+              "url": "/images/huanqiubushou/products/apple/boluo_10.png",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:25:26.000Z",
+              "updated_at": "2016-12-04T09:25:26.000Z"
+            },
+            {
+              "id": 31,
+              "name": "small.jpg",
+              "url": "/images/huanqiubushou/products/apple/small.jpg",
+              "imageable_id": 20,
+              "imageable_type": "Product",
+              "remark": null,
+              "is_deleted": null,
+              "deleted_at": null,
+              "created_at": "2016-12-04T09:26:41.000Z",
+              "updated_at": "2016-12-04T09:26:41.000Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
 ***
 
 ## 创建商品
