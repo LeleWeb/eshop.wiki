@@ -16,12 +16,14 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
         "category_id": 1,
         "unit": "斤/份/个"
     },
-    "price": {
-        "price": 1,
-        "real_price": 1,
-        "unit": 1,
-        "is_default": true
-    }
+    "prices": [
+        {
+            "price": 1,
+            "real_price": 1,
+            "unit": 1,
+            "is_default": true
+        }
+    ]
 }
 ```
 响应：
