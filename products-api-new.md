@@ -18,13 +18,17 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
                 "price": 1,
                 "real_price": 1,
                 "unit": 1,
-                "is_default": true
+                "is_default": true,
+                "display_quantity": 2,
+                "display_unit": "斤/个/份/盒/箱"
             },
             {
                 "price": 2,
                 "real_price": 2,
                 "unit": 2,
-                "is_default": false
+                "is_default": false,
+                "display_quantity": 2,
+                "display_unit": "斤/个/份/盒/箱"
             }
         ]
     }
