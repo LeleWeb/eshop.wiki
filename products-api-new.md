@@ -11,12 +11,16 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
         "name": "洛川红富士",
         "description": "脆甜可口，不打蜡",
         "stock": 100,
-        "price": 1999,
-        "real_price": 999.12,
         "status": 0,
         "remark": "",
         "category_id": 1,
         "unit": "斤/份/个"
+    },
+    "price": {
+        "price": 1,
+        "real_price": 1,
+        "unit": 1,
+        "is_default": true
     }
 }
 ```
