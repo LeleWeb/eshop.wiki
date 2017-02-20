@@ -1,8 +1,95 @@
 ***
 
-## 创建账户
+## 创建商品
 ```
 POST /api/v1/accounts/:account_id/stores/:store_id/products
+```
+参数：
+```
+{
+    "product": {
+        "name": "洛川红富士",
+        "description": "脆甜可口，不打蜡",
+        "stock": 100,
+        "status": 0,
+        "remark": "",
+        "category_id": 1,
+        "prices": [
+            {
+                "price": 1,
+                "real_price": 1,
+                "unit": 1,
+                "is_default": true
+            },
+            {
+                "price": 2,
+                "real_price": 2,
+                "unit": 2,
+                "is_default": false
+            }
+        ]
+    }
+}
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful",
+  "data": {
+    "id": 2166,
+    "uuid": null,
+    "store_id": null,
+    "name": "洛川红富士",
+    "description": "脆甜可口，不打蜡",
+    "detail": null,
+    "stock": 100,
+    "price": null,
+    "real_price": null,
+    "status": 0,
+    "property": null,
+    "is_deleted": false,
+    "remark": "",
+    "deleted_at": null,
+    "created_at": "2017-02-20T15:18:48.000+08:00",
+    "updated_at": "2017-02-20T15:18:48.000+08:00",
+    "category_id": 1,
+    "group_id": null,
+    "unit": null,
+    "amount": null,
+    "prices": [
+      {
+        "id": 9,
+        "product_id": 2166,
+        "price": 1,
+        "real_price": 1,
+        "unit": 1,
+        "is_default": true,
+        "remark": null,
+        "created_at": "2017-02-20T15:18:48.000+08:00",
+        "updated_at": "2017-02-20T15:18:48.000+08:00"
+      },
+      {
+        "id": 10,
+        "product_id": 2166,
+        "price": 2,
+        "real_price": 2,
+        "unit": 2,
+        "is_default": false,
+        "remark": null,
+        "created_at": "2017-02-20T15:18:48.000+08:00",
+        "updated_at": "2017-02-20T15:18:48.000+08:00"
+      }
+    ]
+  }
+}
+```
+
+***
+
+## 修改商品信息
+```
+PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 参数：
 ```
