@@ -40,7 +40,7 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 2166,
+    "id": 2168,
     "uuid": null,
     "store_id": null,
     "name": "洛川红富士",
@@ -54,34 +54,38 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
     "is_deleted": false,
     "remark": "",
     "deleted_at": null,
-    "created_at": "2017-02-20T15:18:48.000+08:00",
-    "updated_at": "2017-02-20T15:18:48.000+08:00",
+    "created_at": "2017-02-20T19:57:55.000+08:00",
+    "updated_at": "2017-02-20T19:57:55.000+08:00",
     "category_id": 1,
     "group_id": null,
     "unit": null,
     "amount": null,
     "prices": [
       {
-        "id": 9,
-        "product_id": 2166,
+        "id": 15,
+        "product_id": 2168,
         "price": 1,
         "real_price": 1,
         "unit": 1,
         "is_default": true,
         "remark": null,
-        "created_at": "2017-02-20T15:18:48.000+08:00",
-        "updated_at": "2017-02-20T15:18:48.000+08:00"
+        "created_at": "2017-02-20T19:57:55.000+08:00",
+        "updated_at": "2017-02-20T19:57:55.000+08:00",
+        "display_quantity": 2,
+        "display_unit": "斤/个/份/盒/箱"
       },
       {
-        "id": 10,
-        "product_id": 2166,
+        "id": 16,
+        "product_id": 2168,
         "price": 2,
         "real_price": 2,
         "unit": 2,
         "is_default": false,
         "remark": null,
-        "created_at": "2017-02-20T15:18:48.000+08:00",
-        "updated_at": "2017-02-20T15:18:48.000+08:00"
+        "created_at": "2017-02-20T19:57:55.000+08:00",
+        "updated_at": "2017-02-20T19:57:55.000+08:00",
+        "display_quantity": 2,
+        "display_unit": "斤/个/份/盒/箱"
       }
     ]
   }
@@ -98,24 +102,28 @@ PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 {
     "product": {
-        "name": "洛川红富士3333",
-        "description": "脆甜可口，不打蜡333",
-        "stock": 1002,
+        "name": "洛川红富士",
+        "description": "脆甜可口，不打蜡",
+        "stock": 100,
         "status": 0,
-        "remark": "22",
+        "remark": "",
         "category_id": 1,
         "prices": [
             {
-                "price": 3,
-                "real_price": 3,
-                "unit": 3,
-                "is_default": true
+                "price": 1,
+                "real_price": 1,
+                "unit": 1,
+                "is_default": true,
+                "display_quantity": 2,
+                "display_unit": "斤/个/份/盒/箱"
             },
             {
-                "price": 4,
-                "real_price": 4,
-                "unit": 4,
-                "is_default": false
+                "price": 2,
+                "real_price": 2,
+                "unit": 2,
+                "is_default": false,
+                "display_quantity": 2,
+                "display_unit": "斤/个/份/盒/箱"
             }
         ]
     }
@@ -128,12 +136,12 @@ PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
   "message": "successful",
   "data": {
     "id": 2167,
-    "name": "洛川红富士3333",
-    "description": "脆甜可口，不打蜡333",
-    "stock": 1002,
+    "name": "洛川红富士",
+    "description": "脆甜可口，不打蜡",
+    "stock": 100,
     "status": 0,
     "category_id": 1,
-    "remark": "22",
+    "remark": "",
     "uuid": null,
     "store_id": null,
     "detail": null,
@@ -143,32 +151,36 @@ PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
     "is_deleted": false,
     "deleted_at": null,
     "created_at": "2017-02-20T15:50:46.000+08:00",
-    "updated_at": "2017-02-20T16:03:32.000+08:00",
+    "updated_at": "2017-02-20T19:58:29.000+08:00",
     "group_id": null,
     "unit": null,
     "amount": null,
     "prices": [
       {
-        "id": 13,
+        "id": 17,
         "product_id": 2167,
-        "price": 3,
-        "real_price": 3,
-        "unit": 3,
+        "price": 1,
+        "real_price": 1,
+        "unit": 1,
         "is_default": true,
         "remark": null,
-        "created_at": "2017-02-20T16:03:32.000+08:00",
-        "updated_at": "2017-02-20T16:03:32.000+08:00"
+        "created_at": "2017-02-20T19:58:29.000+08:00",
+        "updated_at": "2017-02-20T19:58:29.000+08:00",
+        "display_quantity": 2,
+        "display_unit": "斤/个/份/盒/箱"
       },
       {
-        "id": 14,
+        "id": 18,
         "product_id": 2167,
-        "price": 4,
-        "real_price": 4,
-        "unit": 4,
+        "price": 2,
+        "real_price": 2,
+        "unit": 2,
         "is_default": false,
         "remark": null,
-        "created_at": "2017-02-20T16:03:32.000+08:00",
-        "updated_at": "2017-02-20T16:03:32.000+08:00"
+        "created_at": "2017-02-20T19:58:29.000+08:00",
+        "updated_at": "2017-02-20T19:58:29.000+08:00",
+        "display_quantity": 2,
+        "display_unit": "斤/个/份/盒/箱"
       }
     ]
   }
