@@ -1,35 +1,17 @@
-## 创建商品
+## 创建计算
 ```
-POST /api/v1/accounts/:account_id/stores/:store_id/products
+POST /api/v1/computes
 ```
 参数：
+备注：category取值 1:团队套餐。
 ```
 {
-    "product": {
-        "name": "洛川红富士",
-        "description": "脆甜可口，不打蜡",
-        "stock": 100,
-        "status": 0,
-        "remark": "",
-        "category_id": 1,
-        "prices": [
-            {
-                "price": 1,
-                "real_price": 1,
-                "unit": 1,
-                "is_default": true,
-                "display_quantity": 2,
-                "display_unit": "斤/个/份/盒/箱"
-            },
-            {
-                "price": 2,
-                "real_price": 2,
-                "unit": 2,
-                "is_default": false,
-                "display_quantity": 2,
-                "display_unit": "斤/个/份/盒/箱"
-            }
-        ]
+    "compute": {
+        "category": 1,
+        "params": {
+            "money": 100,
+            "number": 10
+        }
     }
 }
 ```
