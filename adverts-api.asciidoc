@@ -160,14 +160,14 @@ PUT /api/v1/adverts/:id
 
 ***
 
-## 删除客户（软删除）
+## 删除广告（软删除）
 ```
-DELETE /api/v1/customers/:id
+DELETE /api/v1/adverts/:id
 ```
 参数：
 ```
 {
-    "suppliers": [
+    "adverts": [
         2
     ]
 }
@@ -183,9 +183,9 @@ DELETE /api/v1/customers/:id
 
 ***
 
-## 查询客户详情
+## 查询广告详情
 ```
-GET /api/v1/customers/:id
+GET /api/v1/adverts/:id
 ```
 参数：
 ```
@@ -238,16 +238,16 @@ GET /api/v1/customers/:id
 
 ***
 
-## 查询客户列表
+## 查询广告列表
 ```
-GET /api/v1/customers
+GET /api/v1/adverts
 ```
 参数：
 ```
-按照广告关联的产品：GET /api/v1/customers?product=xxx
-按照广告分类：GET /api/v1/customers?category=2
-按照广告状态：GET /api/v1/customers?status=xxx
-分页请求参数： GET /api/v1/customers?page=1&per_page=50   
+按照广告关联的产品：GET /api/v1/adverts?product=xxx
+按照广告分类：GET /api/v1/adverts?category=2
+按照广告状态：GET /api/v1/adverts?status=xxx
+分页请求参数： GET /api/v1/adverts?page=1&per_page=50   
 
 ```
 响应：
