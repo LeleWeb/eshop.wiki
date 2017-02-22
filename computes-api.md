@@ -3,7 +3,7 @@
 POST /api/v1/computes
 ```
 参数：
-备注：category取值 1:团队套餐。
+备注：category取值 SINGLE_SETMEAL: 0， PERSONAL_SETMEAL: 1， TEAM_SETMEAL: 2 。
 ```
 {
     "compute": {
