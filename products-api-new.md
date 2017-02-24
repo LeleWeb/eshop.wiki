@@ -30,6 +30,14 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
                 "display_quantity": 2,
                 "display_unit": "斤/个/份/盒/箱"
             }
+        ],
+        "compute_strategies": [
+            {
+                "classify": 2,
+                "average_quantity": 1,
+                "average_unit": 1,
+                "remark": "备注"
+            }
         ]
     }
 }
