@@ -323,15 +323,15 @@ POST /api/v1/orders
 ```
 {
     "order": {
-        "total_price": 12.4
-    },
-    "buyer_id": 1,
-    "buyer_type": "Customer",
-    "shopping_cart_ids": [
-        1,
-        2
-    ],
-    "address_id": 1
+        "total_price": 12.4,
+        "buyer_id": 1,
+        "buyer_type": "Customer",
+        "shopping_cart_ids": [
+            1,
+            2
+        ],
+        "address_id": 1
+    }
 }
 ```
 响应：
