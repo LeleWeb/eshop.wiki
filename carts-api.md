@@ -68,12 +68,14 @@ POST /api/v1/carts
 ```
 {
     "cart": {
+        "product_id": 1,
+        "price_id": 1,
         "amount": "10",
-        "remark": ""
-    },
-    "product_id": 1,
-    "owner_id": 1,
-    "owner_type": "Customer"
+        "total_price": "",
+        "owner_id": 1,
+        "owner_type": "Customer",
+        "remark": "xxx"
+    }
 }
 ```
 响应：
