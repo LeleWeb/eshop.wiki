@@ -323,25 +323,13 @@ POST /api/v1/orders
 ```
 {
     "order": {
-        "total_price": 12.4,
-        "consignee_name": "",
-        "consignee_phone": "",
-        "consignee_address": "",
-        "estimate": ""
+        "total_price": 12.4
     },
     "buyer_id": 1,
     "buyer_type": "Customer",
-    "details": [
-        {
-            "product_id": 1,
-            "quantity": 22,
-            "price": 10
-        },
-        {
-            "product_id": 2,
-            "quantity": 33,
-            "price": 10
-        }
+    "shopping_cart_ids": [
+        1,
+        2
     ],
     "address_id": 1
 }
