@@ -290,6 +290,23 @@ PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
 }
 ```
 
+## 批量查询商品接口
+```
+GET /api/v1/accounts/:account_id/stores/:store_id/products
+```
+参数：
+```
+按照商品属性查询：GET /api/v1/accounts/:account_id/stores/:store_id/products?property=1
+按照商品分类查询：GET /api/v1/accounts/:account_id/stores/:store_id/products?category=2
+分页请求参数： GET /api/v1/accounts/:account_id/stores/:store_id/products?page=1&per_page=50   
+
+实例： GET /api/v1/accounts/:account_id/stores/:store_id/products?property=1&category=1&page=1&per_page=10  
+```
+响应：
+```
+
+```
+
 ***
 
 ## 首页所有数据查询接口
