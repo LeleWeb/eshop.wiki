@@ -327,8 +327,7 @@ POST /api/v1/orders
         "buyer_id": 1,
         "buyer_type": "Customer",
         "shopping_cart_ids": [
-            1,
-            2
+            110
         ],
         "address_id": 1
     }
