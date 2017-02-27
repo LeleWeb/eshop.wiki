@@ -8,10 +8,8 @@ POST /api/v1/computes
 {
     "compute": {
         "category": 1,
-        "params": {
-            "money": 100,
-            "number": 10
-        }
+        "money": 100,
+        "number": 10
     }
 }
 ```
