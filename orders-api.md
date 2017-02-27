@@ -454,3 +454,23 @@ id: account id
 
 ***
 
+## 打印订单清单
+```
+POST /api/v1/orders/:order_id/print
+```
+参数：
+```
+无
+```
+响应：
+```
+{
+    "code": 0,
+    "message": "successful",
+    "data": {
+        "responseCode": 0,
+        "msg": "服务器接收订单成功",
+        "orderindex": "xxxxxxxxxxxxxxxxxx"
+    }
+}
+```
