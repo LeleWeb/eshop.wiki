@@ -14,14 +14,37 @@ GET /api/v1/addresses?customer_id=x
   "message": "successful",
   "data": [
     {
-      "id": 1,
-      "customer_id": 22,
-      "mobile_number": "22",
-      "detailed_address": "",
+      "id": 463,
+      "customer_id": 1,
+      "is_default": false,
+      "remark": null,
+      "created_at": "2017-02-15T15:11:27.000+08:00",
+      "updated_at": "2017-03-01T18:36:26.000+08:00",
+      "phone": "18012346547",
+      "address": "西安市雁塔区丈八西路东滩5排1号",
+      "name": "zhangwei"
+    },
+    {
+      "id": 467,
+      "customer_id": 1,
       "is_default": true,
       "remark": null,
-      "created_at": "2016-12-22T18:03:05.000Z",
-      "updated_at": "2016-12-22T18:05:20.000Z"
+      "created_at": "2017-03-01T18:36:26.000+08:00",
+      "updated_at": "2017-03-01T19:21:32.000+08:00",
+      "phone": "18132144569",
+      "address": "华为新基地南门11",
+      "name": "中文11"
+    },
+    {
+      "id": 468,
+      "customer_id": 1,
+      "is_default": false,
+      "remark": null,
+      "created_at": "2017-03-01T19:21:18.000+08:00",
+      "updated_at": "2017-03-01T19:21:32.000+08:00",
+      "phone": "18132144569",
+      "address": "华为新基地南门",
+      "name": "中文"
     }
   ]
 }
@@ -42,14 +65,15 @@ id: account id
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 1,
-    "customer_id": 22,
-    "mobile_number": "22",
-    "detailed_address": "",
+    "id": 467,
+    "customer_id": 1,
     "is_default": true,
     "remark": null,
-    "created_at": "2016-12-22T18:03:05.000Z",
-    "updated_at": "2016-12-22T18:05:20.000Z"
+    "created_at": "2017-03-01T18:36:26.000+08:00",
+    "updated_at": "2017-03-01T19:21:32.000+08:00",
+    "phone": "18132144569",
+    "address": "华为新基地南门11",
+    "name": "中文11"
   }
 }
 ```
@@ -64,11 +88,12 @@ POST /api/v1/addresses
 ```
 {
     "address": {
-        "mobile_number": "11",
-        "detailed_address": "",
-        "is_default": true
-    },
-    "customer_id": 1
+        "name": "中文",
+        "phone": "18132144569",
+        "address": "华为新基地南门",
+        "is_default": true,
+        "customer_id": 1
+    }
 }
 ```
 响应：
@@ -77,14 +102,15 @@ POST /api/v1/addresses
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 1,
-    "customer_id": 22,
-    "mobile_number": "11",
-    "detailed_address": "",
+    "id": 468,
+    "customer_id": 1,
     "is_default": true,
     "remark": null,
-    "created_at": "2016-12-22T18:03:05.000Z",
-    "updated_at": "2016-12-22T18:03:05.000Z"
+    "created_at": "2017-03-01T19:21:18.000+08:00",
+    "updated_at": "2017-03-01T19:21:18.000+08:00",
+    "phone": "18132144569",
+    "address": "华为新基地南门",
+    "name": "中文"
   }
 }
 ```
@@ -99,9 +125,11 @@ PUT /api/v1/addresses/:id
 ```
 {
     "address": {
-        "mobile_number": "22",
-        "detailed_address": "",
-        "is_default": true
+        "name": "中文11",
+        "phone": "18132144569",
+        "address": "华为新基地南门11",
+        "is_default": true,
+        "customer_id": 1
     }
 }
 ```
@@ -111,14 +139,15 @@ PUT /api/v1/addresses/:id
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 1,
-    "mobile_number": "22",
-    "detailed_address": "",
+    "id": 467,
+    "customer_id": 1,
+    "name": "中文11",
+    "phone": "18132144569",
+    "address": "华为新基地南门11",
     "is_default": true,
-    "customer_id": 22,
     "remark": null,
-    "created_at": "2016-12-22T18:03:05.000Z",
-    "updated_at": "2016-12-22T18:05:20.000Z"
+    "created_at": "2017-03-01T18:36:26.000+08:00",
+    "updated_at": "2017-03-01T19:21:32.000+08:00"
   }
 }
 ```
