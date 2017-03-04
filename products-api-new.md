@@ -38,7 +38,14 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
                 "average_unit": 1,
                 "remark": "备注"
             }
-        ]
+        ],
+        "group_buying": {
+            "target_amount": 100.2,
+            "begin_time": "2017-03-04 16:51",
+            "end_time": "2017-03-0816: 50",
+            "limit_min": "2017-03-0416: 50",
+            "limit_max": "2017-03-0816: 50"
+        }
     }
 }
 ```
