@@ -34,9 +34,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -49,12 +50,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         }
       ],
-      "total_price": 70
+      "sum_price": 70
     },
     {
       "plans": [
@@ -69,9 +71,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -84,12 +87,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         }
       ],
-      "total_price": 70
+      "sum_price": 70
     },
     {
       "plans": [
@@ -104,9 +108,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 107,
@@ -119,12 +124,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         }
       ],
-      "total_price": 90
+      "sum_price": 90
     },
     {
       "plans": [
@@ -139,9 +145,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 106,
@@ -154,12 +161,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         }
       ],
-      "total_price": 90
+      "sum_price": 90
     },
     {
       "plans": [
@@ -174,9 +182,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 129,
@@ -189,12 +198,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 70
+      "sum_price": 70
     },
     {
       "plans": [
@@ -209,9 +219,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -224,9 +235,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -239,12 +251,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         }
       ],
-      "total_price": 80
+      "sum_price": 80
     },
     {
       "plans": [
@@ -259,9 +272,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -274,9 +288,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 107,
@@ -289,12 +304,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         }
       ],
-      "total_price": 100
+      "sum_price": 100
     },
     {
       "plans": [
@@ -309,9 +325,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -324,9 +341,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 106,
@@ -339,12 +357,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         }
       ],
-      "total_price": 100
+      "sum_price": 100
     },
     {
       "plans": [
@@ -359,9 +378,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -374,9 +394,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 129,
@@ -389,12 +410,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 80
+      "sum_price": 80
     },
     {
       "plans": [
@@ -409,9 +431,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 107,
@@ -424,9 +447,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 106,
@@ -439,12 +463,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         }
       ],
-      "total_price": 70
+      "sum_price": 70
     },
     {
       "plans": [
@@ -459,9 +484,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -474,9 +500,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 107,
@@ -489,12 +516,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         }
       ],
-      "total_price": 100
+      "sum_price": 100
     },
     {
       "plans": [
@@ -509,9 +537,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -524,9 +553,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 106,
@@ -539,12 +569,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         }
       ],
-      "total_price": 100
+      "sum_price": 100
     },
     {
       "plans": [
@@ -559,9 +590,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -574,9 +606,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 129,
@@ -589,12 +622,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 80
+      "sum_price": 80
     },
     {
       "plans": [
@@ -609,9 +643,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 107,
@@ -624,9 +659,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 106,
@@ -639,12 +675,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         }
       ],
-      "total_price": 120
+      "sum_price": 120
     },
     {
       "plans": [
@@ -659,9 +696,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 107,
@@ -674,9 +712,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 129,
@@ -689,12 +728,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 100
+      "sum_price": 100
     },
     {
       "plans": [
@@ -709,9 +749,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 106,
@@ -724,9 +765,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         },
         {
           "id": 129,
@@ -739,12 +781,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 100
+      "sum_price": 100
     },
     {
       "plans": [
@@ -759,9 +802,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 107,
@@ -774,9 +818,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 106,
@@ -789,12 +834,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         }
       ],
-      "total_price": 70
+      "sum_price": 70
     },
     {
       "plans": [
@@ -809,9 +855,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 106,
@@ -824,9 +871,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         },
         {
           "id": 129,
@@ -839,12 +887,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 70
+      "sum_price": 70
     },
     {
       "plans": [
@@ -859,9 +908,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -874,9 +924,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -889,9 +940,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 107,
@@ -904,12 +956,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         }
       ],
-      "total_price": 110
+      "sum_price": 110
     },
     {
       "plans": [
@@ -924,9 +977,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -939,9 +993,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -954,9 +1009,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 106,
@@ -969,12 +1025,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         }
       ],
-      "total_price": 110
+      "sum_price": 110
     },
     {
       "plans": [
@@ -989,9 +1046,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -1004,9 +1062,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -1019,9 +1078,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 129,
@@ -1034,12 +1094,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 90
+      "sum_price": 90
     },
     {
       "plans": [
@@ -1054,9 +1115,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -1069,9 +1131,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 107,
@@ -1084,9 +1147,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 129,
@@ -1099,12 +1163,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 110
+      "sum_price": 110
     },
     {
       "plans": [
@@ -1119,9 +1184,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -1134,9 +1200,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 106,
@@ -1149,9 +1216,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         },
         {
           "id": 129,
@@ -1164,12 +1232,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 110
+      "sum_price": 110
     },
     {
       "plans": [
@@ -1184,9 +1253,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 102,
@@ -1199,9 +1269,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 107,
@@ -1214,9 +1285,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 106,
@@ -1229,12 +1301,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         }
       ],
-      "total_price": 80
+      "sum_price": 80
     },
     {
       "plans": [
@@ -1249,9 +1322,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 107,
@@ -1264,9 +1338,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 106,
@@ -1279,9 +1354,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         },
         {
           "id": 129,
@@ -1294,77 +1370,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 80
-    },
-    {
-      "plans": [
-        {
-          "id": 96,
-          "product_id": 2221,
-          "classify": 2,
-          "average_quantity": 1,
-          "average_unit": 1,
-          "remark": 0,
-          "is_deleted": null,
-          "deleted_at": null,
-          "created_at": "2017-02-25T22:15:14.000+08:00",
-          "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
-        },
-        {
-          "id": 102,
-          "product_id": 2224,
-          "classify": 2,
-          "average_quantity": 1,
-          "average_unit": 1,
-          "remark": 0,
-          "is_deleted": null,
-          "deleted_at": null,
-          "created_at": "2017-02-25T22:19:59.000+08:00",
-          "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
-        },
-        {
-          "id": 107,
-          "product_id": 2225,
-          "classify": 2,
-          "average_quantity": 1,
-          "average_unit": 1,
-          "remark": 0,
-          "is_deleted": null,
-          "deleted_at": null,
-          "created_at": "2017-02-25T22:31:32.000+08:00",
-          "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
-        },
-        {
-          "id": 129,
-          "product_id": 2230,
-          "classify": 2,
-          "average_quantity": 1,
-          "average_unit": 1,
-          "remark": 0,
-          "is_deleted": null,
-          "deleted_at": null,
-          "created_at": "2017-02-26T22:54:51.000+08:00",
-          "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
-        }
-      ],
-      "total_price": 110
+      "sum_price": 80
     },
     {
       "plans": [
@@ -1379,9 +1391,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -1394,24 +1407,26 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
-          "id": 106,
-          "product_id": 2226,
+          "id": 107,
+          "product_id": 2225,
           "classify": 2,
           "average_quantity": 1,
           "average_unit": 1,
           "remark": 0,
           "is_deleted": null,
           "deleted_at": null,
-          "created_at": "2017-02-25T22:31:10.000+08:00",
-          "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "created_at": "2017-02-25T22:31:32.000+08:00",
+          "updated_at": "2017-02-25T22:31:32.000+08:00",
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 129,
@@ -1424,12 +1439,82 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 110
+      "sum_price": 110
+    },
+    {
+      "plans": [
+        {
+          "id": 96,
+          "product_id": 2221,
+          "classify": 2,
+          "average_quantity": 1,
+          "average_unit": 1,
+          "remark": 0,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-02-25T22:15:14.000+08:00",
+          "updated_at": "2017-02-25T22:15:14.000+08:00",
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
+        },
+        {
+          "id": 102,
+          "product_id": 2224,
+          "classify": 2,
+          "average_quantity": 1,
+          "average_unit": 1,
+          "remark": 0,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-02-25T22:19:59.000+08:00",
+          "updated_at": "2017-02-25T22:19:59.000+08:00",
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
+        },
+        {
+          "id": 106,
+          "product_id": 2226,
+          "classify": 2,
+          "average_quantity": 1,
+          "average_unit": 1,
+          "remark": 0,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-02-25T22:31:10.000+08:00",
+          "updated_at": "2017-02-25T22:31:10.000+08:00",
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
+        },
+        {
+          "id": 129,
+          "product_id": 2230,
+          "classify": 2,
+          "average_quantity": 1,
+          "average_unit": 1,
+          "remark": 0,
+          "is_deleted": null,
+          "deleted_at": null,
+          "created_at": "2017-02-26T22:54:51.000+08:00",
+          "updated_at": "2017-02-26T22:54:51.000+08:00",
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
+        }
+      ],
+      "sum_price": 110
     },
     {
       "plans": [
@@ -1444,9 +1529,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 107,
@@ -1459,9 +1545,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 106,
@@ -1474,9 +1561,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         },
         {
           "id": 129,
@@ -1489,12 +1577,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 80
+      "sum_price": 80
     },
     {
       "plans": [
@@ -1509,9 +1598,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -1524,9 +1614,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -1539,9 +1630,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 107,
@@ -1554,9 +1646,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 129,
@@ -1569,12 +1662,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 120
+      "sum_price": 120
     },
     {
       "plans": [
@@ -1589,9 +1683,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 96,
@@ -1604,9 +1699,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:15:14.000+08:00",
           "updated_at": "2017-02-25T22:15:14.000+08:00",
-          "product": "西瓜",
-          "quantity": 10,
-          "price": 60
+          "price_id": 161,
+          "amount": 10,
+          "total_price": 60,
+          "product": "西瓜"
         },
         {
           "id": 102,
@@ -1619,9 +1715,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 106,
@@ -1634,9 +1731,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         },
         {
           "id": 129,
@@ -1649,12 +1747,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 120
+      "sum_price": 120
     },
     {
       "plans": [
@@ -1669,9 +1768,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T23:48:33.000+08:00",
           "updated_at": "2017-02-26T23:48:33.000+08:00",
-          "product": "白心火龙果",
-          "quantity": 10,
-          "price": 10
+          "price_id": 248,
+          "amount": 10,
+          "total_price": 10,
+          "product": "白心火龙果"
         },
         {
           "id": 102,
@@ -1684,9 +1784,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:19:59.000+08:00",
           "updated_at": "2017-02-25T22:19:59.000+08:00",
-          "product": "新疆库尔勒香梨",
-          "quantity": 10,
-          "price": 10
+          "price_id": 167,
+          "amount": 10,
+          "total_price": 10,
+          "product": "新疆库尔勒香梨"
         },
         {
           "id": 107,
@@ -1699,9 +1800,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:32.000+08:00",
           "updated_at": "2017-02-25T22:31:32.000+08:00",
-          "product": "个人水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 176,
+          "amount": 10,
+          "total_price": 30,
+          "product": "个人水果混搭"
         },
         {
           "id": 106,
@@ -1714,9 +1816,10 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-25T22:31:10.000+08:00",
           "updated_at": "2017-02-25T22:31:10.000+08:00",
-          "product": "团队水果混搭",
-          "quantity": 10,
-          "price": 30
+          "price_id": 173,
+          "amount": 10,
+          "total_price": 30,
+          "product": "团队水果混搭"
         },
         {
           "id": 129,
@@ -1729,12 +1832,13 @@ POST /api/v1/computes
           "deleted_at": null,
           "created_at": "2017-02-26T22:54:51.000+08:00",
           "updated_at": "2017-02-26T22:54:51.000+08:00",
-          "product": "繁花·混合鲜花月套餐",
-          "quantity": 10,
-          "price": 10
+          "price_id": 245,
+          "amount": 10,
+          "total_price": 10,
+          "product": "繁花·混合鲜花月套餐"
         }
       ],
-      "total_price": 90
+      "sum_price": 90
     }
   ]
 }
