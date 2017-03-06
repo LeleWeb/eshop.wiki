@@ -201,9 +201,7 @@ DELETE /api/v1/adverts/:id
 参数：
 ```
 {
-    "adverts": [
-        2
-    ]
+    "products_delete": true
 }
 
 ```
