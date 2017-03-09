@@ -12,6 +12,7 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
         "stock": 100,
         "status": 0,
         "remark": "",
+        "property": 1,
         "category_id": 1,
         "prices": [
             {
@@ -41,10 +42,10 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
         ],
         "group_buying": {
             "target_amount": 100.2,
-            "begin_time": "2017-03-04 16:51",
-            "end_time": "2017-03-0816: 50",
-            "limit_min": "2017-03-0416: 50",
-            "limit_max": "2017-03-0816: 50"
+            "begin_time": "2017-03-04 16:51:00",
+            "end_time": "2017-03-08 16:51:00",
+            "limit_min": 1.0,
+            "limit_max": 2.0
         }
     }
 }
