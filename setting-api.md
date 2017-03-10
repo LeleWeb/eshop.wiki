@@ -1,5 +1,5 @@
 
-## 创建广告
+## 创建设置（目前只支持设置首页商品）
 ```
 POST /api/v1/settings
 ```
@@ -27,7 +27,7 @@ POST /api/v1/settings
     }
 }
 备注：setting_type为设置类型，1：首页商品设置
-category：为商品类型，对应首页需要显示的分类呈现；
+category：为商品类型，对应首页需要显示的分类呈现，取值定义同 product表的category字段；
 ```
 响应：
 ```
