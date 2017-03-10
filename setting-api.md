@@ -32,75 +32,98 @@ category：为商品类型，对应首页需要显示的分类呈现，取值定
 响应：
 ```
 {
-  "code": 0,
-  "message": "successful",
-  "data": {
-    "id": 12,
-    "store_id": null,
-    "title": "三八节首页轮播广告",
-    "description": "广告描述",
-    "status": 1,
-    "category": 1,
-    "remark": "xxx",
-    "created_at": "2017-02-21T14:57:15.000+08:00",
-    "updated_at": "2017-02-21T14:57:15.000+08:00",
-    "is_deleted": false,
-    "deleted_at": null,
-    "products": [
-      {
-        "id": 2146,
-        "uuid": null,
-        "store_id": null,
-        "name": "繁花·混合鲜花月套餐",
-        "description": "一周一花，每月4次，精选3-5种当季花材，品种随机",
-        "detail": null,
-        "stock": 1000,
-        "price": 159,
-        "real_price": 172,
-        "status": null,
-        "property": null,
-        "is_deleted": true,
-        "remark": null,
-        "deleted_at": null,
-        "created_at": "2017-02-12T23:17:49.000+08:00",
-        "updated_at": "2017-02-12T23:18:06.000+08:00",
-        "category_id": 1,
-        "group_id": null,
-        "unit": "斤",
-        "amount": null,
-        "categories": [
-          {
-            "id": 1,
-            "name": "环球捕手",
-            "parent_id": 1,
-            "lft": 1,
-            "rgt": 12,
-            "depth": 0,
-            "children_count": 0,
-            "created_at": "2016-12-23T14:50:36.000+08:00",
-            "updated_at": "2017-01-02T22:21:34.000+08:00"
-          }
-        ],
-        "pictures": {
-          "1": [],
-          "2": [
+    "code": 0,
+    "message": "successful",
+    "data": {
+        "1": [
             {
-              "id": 111,
-              "image_id": 77,
-              "document": {
-                "url": "/uploads/document/document/111/1378060-364fb5899d9d784b.jpg"
-              },
-              "created_at": "2017-02-12T23:17:55.000+08:00",
-              "updated_at": "2017-02-12T23:17:55.000+08:00"
+                "name": "洛川红富士",
+                "description": "脆甜可口，不打蜡",
+                "stock": 100,
+                "status": 0,
+                "remark": "",
+                "property": 1,
+                "category_id": 1,
+                "prices": [
+                    {
+                        "price": 1,
+                        "real_price": 1,
+                        "unit": 1,
+                        "is_default": true,
+                        "display_quantity": 2,
+                        "display_unit": "斤/个/份/盒/箱"
+                    },
+                    {
+                        "price": 2,
+                        "real_price": 2,
+                        "unit": 2,
+                        "is_default": false,
+                        "display_quantity": 2,
+                        "display_unit": "斤/个/份/盒/箱"
+                    }
+                ],
+                "compute_strategies": [
+                    {
+                        "classify": 2,
+                        "average_quantity": 1,
+                        "average_unit": 1,
+                        "remark": "备注"
+                    }
+                ],
+                "group_buying": {
+                    "target_amount": 100.2,
+                    "begin_time": "2017-03-04 16:51:00",
+                    "end_time": "2017-03-08 16:51:00",
+                    "limit_min": 1,
+                    "limit_max": 2
+                }
             }
-          ],
-          "3": []
-        },
-        "is_collected": false,
-        "prices": []
-      }
-    ]
-  }
+        ],
+        "2": [
+            {
+                "name": "洛川红富士",
+                "description": "脆甜可口，不打蜡",
+                "stock": 100,
+                "status": 0,
+                "remark": "",
+                "property": 1,
+                "category_id": 1,
+                "prices": [
+                    {
+                        "price": 1,
+                        "real_price": 1,
+                        "unit": 1,
+                        "is_default": true,
+                        "display_quantity": 2,
+                        "display_unit": "斤/个/份/盒/箱"
+                    },
+                    {
+                        "price": 2,
+                        "real_price": 2,
+                        "unit": 2,
+                        "is_default": false,
+                        "display_quantity": 2,
+                        "display_unit": "斤/个/份/盒/箱"
+                    }
+                ],
+                "compute_strategies": [
+                    {
+                        "classify": 2,
+                        "average_quantity": 1,
+                        "average_unit": 1,
+                        "remark": "备注"
+                    }
+                ],
+                "group_buying": {
+                    "target_amount": 100.2,
+                    "begin_time": "2017-03-04 16:51:00",
+                    "end_time": "2017-03-08 16:51:00",
+                    "limit_min": 1,
+                    "limit_max": 2
+                }
+            }
+        ]
+    }
 }
 ```
 
