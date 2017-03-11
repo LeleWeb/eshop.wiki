@@ -326,10 +326,12 @@ POST /api/v1/orders
         "total_price": 12.4,
         "buyer_id": 1,
         "buyer_type": "Customer",
+        "pay_away": 1,
+        "delivery_time": "2017-03-11 14:14:00",
         "shopping_cart_ids": [
             110
         ],
-        "address_id": 1
+        "address_id": 463
     }
 }
 ```
@@ -340,35 +342,197 @@ POST /api/v1/orders
   "message": "successful",
   "data": {
     "order": {
-      "id": 65,
-      "order_number": "37e32a553548c3f9972fbe782660d520",
-      "status": 1,
-      "total_price": 0.01,
-      "buyer_id": 22,
-      "buyer_type": "Customer",
-      "estimate": null,
-      "remark": "",
-      "is_deleted": null,
-      "deleted_at": null,
-      "created_at": "2016-12-19T14:02:06.000Z",
-      "updated_at": "2016-12-19T14:02:06.000Z",
-      "pay_away": 1,
-      "time_start": "2016-12-19T22:02:06.000Z",
-      "time_expire": "2016-12-19T22:02:06.000Z",
-      "consignee_name": "zw",
-      "consignee_phone": "111",
-      "consignee_address": "shanxi",
-      "pay_price": 0.01
+      "code": 0,
+      "message": "successful",
+      "data": {
+        "id": 64,
+        "order_number": "0000120170311141424",
+        "status": 1,
+        "total_price": 24,
+        "buyer_id": 1,
+        "buyer_type": "Customer",
+        "estimate": null,
+        "remark": null,
+        "is_deleted": null,
+        "deleted_at": null,
+        "created_at": "2017-03-11T14:14:24.000+08:00",
+        "updated_at": "2017-03-11T14:14:24.000+08:00",
+        "pay_away": 1,
+        "time_start": "2017-03-11T14:14:24.000+08:00",
+        "time_expire": "2017-03-11T14:14:24.000+08:00",
+        "consignee_name": "zhangwei",
+        "consignee_phone": "18012346547",
+        "consignee_address": "西安市雁塔区丈八西路东滩5排1号",
+        "pay_price": 24,
+        "shipping_type": null,
+        "shipping_number": null,
+        "payment_time": null,
+        "delivery_time": "2017-03-11T14:14:00.000+08:00",
+        "order_details": [
+          {
+            "id": 110,
+            "property": 1,
+            "product_id": 2167,
+            "price_id": 249,
+            "amount": 10,
+            "order_id": 64,
+            "owner_id": 1,
+            "total_price": 12,
+            "is_deleted": true,
+            "owner_type": "Customer",
+            "remark": "xxx",
+            "deleted_at": "2017-03-07T15:34:14.000+08:00",
+            "created_at": "2017-02-27T10:47:41.000+08:00",
+            "updated_at": "2017-03-11T14:14:24.000+08:00",
+            "parent_id": null,
+            "product": {
+              "id": 2167,
+              "uuid": null,
+              "store_id": null,
+              "name": "洛川红富士3333",
+              "description": "脆甜可口，不打蜡333",
+              "detail": null,
+              "stock": 1002,
+              "price": null,
+              "real_price": null,
+              "status": 0,
+              "property": 1,
+              "is_deleted": true,
+              "remark": "22",
+              "deleted_at": "2017-02-23T23:20:42.000+08:00",
+              "created_at": "2017-02-20T15:50:46.000+08:00",
+              "updated_at": "2017-02-23T23:20:42.000+08:00",
+              "category_id": 1,
+              "group_id": null,
+              "unit": null,
+              "amount": null,
+              "prices": [],
+              "compute_strategies": [],
+              "group_buying": null,
+              "categories": [
+                {
+                  "id": 1,
+                  "name": "环球捕手",
+                  "parent_id": 1,
+                  "lft": 1,
+                  "rgt": 12,
+                  "depth": 0,
+                  "children_count": 0,
+                  "created_at": "2016-12-23T14:50:36.000+08:00",
+                  "updated_at": "2017-01-02T22:21:34.000+08:00"
+                }
+              ],
+              "pictures": {
+                "1": [],
+                "2": [],
+                "3": []
+              },
+              "is_collected": false
+            },
+            "price": {
+              "id": 249,
+              "product_id": 2209,
+              "price": 1,
+              "real_price": 1,
+              "unit": 4,
+              "is_default": false,
+              "remark": null,
+              "created_at": "2017-02-26T23:48:33.000+08:00",
+              "updated_at": "2017-02-26T23:48:33.000+08:00",
+              "display_quantity": 20,
+              "display_unit": 2,
+              "is_deleted": false,
+              "deleted_at": null
+            },
+            "subitems": [
+              {
+                "parent_id": 110,
+                "id": 111,
+                "property": 1,
+                "product_id": 2168,
+                "price_id": 249,
+                "amount": 10,
+                "order_id": null,
+                "owner_id": null,
+                "total_price": 12,
+                "is_deleted": false,
+                "owner_type": null,
+                "remark": "xxx",
+                "deleted_at": null,
+                "created_at": "2017-02-27T10:47:41.000+08:00",
+                "updated_at": "2017-02-27T10:47:41.000+08:00",
+                "product": {
+                  "id": 2168,
+                  "uuid": null,
+                  "store_id": null,
+                  "name": "洛川红富士",
+                  "description": "脆甜可口，不打蜡",
+                  "detail": null,
+                  "stock": 100,
+                  "price": null,
+                  "real_price": null,
+                  "status": 0,
+                  "property": 1,
+                  "is_deleted": true,
+                  "remark": "",
+                  "deleted_at": "2017-02-23T16:53:59.000+08:00",
+                  "created_at": "2017-02-20T19:57:55.000+08:00",
+                  "updated_at": "2017-02-23T16:53:59.000+08:00",
+                  "category_id": 1,
+                  "group_id": null,
+                  "unit": null,
+                  "amount": null,
+                  "prices": [],
+                  "compute_strategies": [],
+                  "group_buying": null,
+                  "categories": [
+                    {
+                      "id": 1,
+                      "name": "环球捕手",
+                      "parent_id": 1,
+                      "lft": 1,
+                      "rgt": 12,
+                      "depth": 0,
+                      "children_count": 0,
+                      "created_at": "2016-12-23T14:50:36.000+08:00",
+                      "updated_at": "2017-01-02T22:21:34.000+08:00"
+                    }
+                  ],
+                  "pictures": {
+                    "1": [],
+                    "2": [],
+                    "3": []
+                  },
+                  "is_collected": false
+                },
+                "price": {
+                  "id": 249,
+                  "product_id": 2209,
+                  "price": 1,
+                  "real_price": 1,
+                  "unit": 4,
+                  "is_default": false,
+                  "remark": null,
+                  "created_at": "2017-02-26T23:48:33.000+08:00",
+                  "updated_at": "2017-02-26T23:48:33.000+08:00",
+                  "display_quantity": 20,
+                  "display_unit": 2,
+                  "is_deleted": false,
+                  "deleted_at": null
+                },
+                "subitems": []
+              }
+            ]
+          }
+        ]
+      }
     },
     "prepay_data": {
-      "appId": "wx0958a9b801758435",
-      "timeStamp": 1482156127,
-      "nonceStr": "785b7b624578ce8e65f78b8ecc5df60c",
-      "package": "prepay_id=wx20161219220209f34a3de9040309858606",
-      "signType": "SHA1",
-      "paySign": "0AF1AC40DA878EBEDDD5BCFDD61E1A20",
-      "config_signature": "2cc1e58a904f6cdded8c6e6e9e16adc9ef946b59",
-      "jsapi_ticket": "kgt8ON7yVITDhtdwci0qebSmv90ASVgKVkK5adhlkuU0DLXnTqzLNao6q_WGijeUvo8Wo2T0BBxVX5EoZ3Ckdg"
+      "return_code": "FAIL",
+      "return_msg": "appid参数长度有误",
+      "result_code": null,
+      "err_code": null,
+      "err_code_des": null
     }
   }
 }
