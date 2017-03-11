@@ -5,6 +5,7 @@ GET /api/v1/orders?buyer_type=x&buyer_id=x
 GET /api/v1/orders?status=1
 GET /api/v1/orders?begin_time=xxx&end_time=xxx
 GET /api/v1/orders?page=1&per_page=25  
+GET /api/v1/orders?pay_away=1  
 备注： buyer_type,buyer_id为原子参数，begin_time,end_time为原子参数，page,per_page为原子参数，必须成对出现；  
 以上三种类型参数可以自由组合：?status=4&buyer_type=Customer&buyer_id=1&page=1&per_page=25  
 ```
